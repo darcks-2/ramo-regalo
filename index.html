@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es">
-<script type="module" crossorigin src="/ramo-regalo/assets/index-DvVd3qPA.js"></script>
-<link rel="stylesheet" crossorigin href="/ramo-regalo/assets/index-DE7aT9KN.css">
+<script type="module" crossorigin src="/ramo-regalo/assets/index-DGB9Cghc.js"></script>
+<link rel="stylesheet" crossorigin href="/ramo-regalo/assets/index-BCwFzdhU.css">
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -12,5 +12,18 @@
 <title>Un ramo para vos</title>
 <main id="viewer" aria-label="Ramo de flores en tres dimensiones">
   <p id="status" role="status">Abriendo el ramo…</p>
-</main>
+  <div class="controls" id="controls" hidden>
+    <div class="styles" role="group" aria-label="Estilo del ramo">
+      <button type="button" data-style="realistic" aria-pressed="true">Realista</button>
+      <button type="button" data-style="bricks" aria-pressed="false" aria-label="Bloques tipo LEGO">Bloques</button>
+      <button type="button" data-style="voxel" aria-pressed="false">Vóxel</button>
+      <button type="button" data-style="liquid" aria-pressed="false">Líquido</button>
+      <button type="button" data-style="crystal" aria-pressed="false">Cristal</button>
+    </div>
+    <div class="view-controls" role="group" aria-label="Vista del ramo">
+      <button id="view-toggle" type="button"><span aria-hidden="true">↥</span><span>Desde abajo</span></button>
+      <button id="replay" type="button" hidden><span aria-hidden="true">↻</span><span>Repetir caída</span></button>
+    </div>
+  </div>
+</main>
 </html>
